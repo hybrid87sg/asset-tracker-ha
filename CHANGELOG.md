@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- Sheet import fix: rows whose ID is stored as a number (shown as D001, L005, ...) were skipped; they are imported now
+- Serial and IMEI typed in the separate columns are read; formula errors like #VALUE! are ignored
+
 ## 0.3.0
 - Import the old Google Sheet from the web admin: upload the .xlsx, preview, then import
 

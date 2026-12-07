@@ -1,5 +1,5 @@
 name: IT Asset Tracker
-version: "0.3.0"
+version: "0.3.1"
 slug: asset_tracker
 description: In-house IT asset register (web admin + API) for the Asset Scanner app
 url: https://github.com/hybrid87sg/asset-tracker-ha
