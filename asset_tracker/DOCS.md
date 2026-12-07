@@ -15,6 +15,14 @@ Web admin and API for the asset register. The Asset Scanner Android app connects
 
 The host port (8100) can be changed in the **Network** section.
 
+## Importing the old Google Sheet
+1. In Google Sheets choose **File › Download › Microsoft Excel (.xlsx)**.
+2. Open the web admin, go to **Assets** and press **Import from Google Sheet** (top right).
+3. Choose the file and press **Preview**. Nothing is saved yet: you see how many assets each tab gives, plus a list of rows to check (duplicate serials or IMEIs, bad IMEI check digits) and rows skipped.
+4. Press **Import**.
+
+Asset IDs already on the server are left unchanged, so it is safe to run again. Remote PINs, admin passwords and finance numbers are not copied.
+
 ## Your data
 Everything is stored in this add-on's own data folder (`assets.sqlite3` plus uploaded files) and is included in **Home Assistant backups**. The add-on is briefly stopped during a backup so the database copy is consistent.
 

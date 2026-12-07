@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0
+- Import the old Google Sheet from the web admin: upload the .xlsx, preview, then import
+
 ## 0.2.0
 - Asset Scanner app can connect to the server: login, read and save assets, assign to teams/locations/people
 - Scan source of each field (barcode, printed text, typed) is stored with the asset
