@@ -1,0 +1,27 @@
+name: IT Asset Tracker
+version: "0.1.0"
+slug: asset_tracker
+description: In-house IT asset register (web admin + API) for the Asset Scanner app
+url: https://github.com/hybrid87sg/asset-tracker-ha
+image: "ghcr.io/hybrid87sg/{arch}-asset-tracker-addon"
+arch:
+  - amd64
+  - aarch64
+  - armv7
+startup: application
+boot: auto
+# Stops the add-on during backups so the database file is copied in a consistent state.
+backup: cold
+ports:
+  8000/tcp: 8100
+ports_description:
+  8000/tcp: Web admin and API
+webui: "http://[HOST]:[PORT:8000]/admin/"
+options:
+  admin_username: admin
+  admin_password: ""
+  external_url: ""
+schema:
+  admin_username: str
+  admin_password: password
+  external_url: "url?"
